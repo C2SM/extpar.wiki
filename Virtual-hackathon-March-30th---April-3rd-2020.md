@@ -2,6 +2,8 @@
 
 Participants: Katie (ETHZ), Jonas (ETHZ), Juergen (DWD), Uwe (MPIM), Luis (MPIM)
 
+_Next meeting: March 31st, 2020 - 9:30_
+
 **Remember to branch of develop!**
 
 ## git-lfs for input data
