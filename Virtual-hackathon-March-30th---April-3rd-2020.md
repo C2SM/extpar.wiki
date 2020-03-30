@@ -4,7 +4,7 @@ Participants: Katie (ETHZ), Jonas (ETHZ), Juergen (DWD), Uwe (MPIM), Luis (MPIM)
 
 _Next meeting: March 31st, 2020 - 9:30_
 
-**Remember to branch of develop!**
+**Remember to branch off develop!**
 
 ## git-lfs for input data
 
@@ -12,10 +12,17 @@ _Next meeting: March 31st, 2020 - 9:30_
 2. Jonas, Juergen: work on the directory hierarchy/layout, ASTER data need to be compressed/decompressed on the fly
 3. All: Review layout and get implemented at DKRZ
 
+Documentation: 
+1. Add explanation of data repository in Extpar manual section 1.1 
+2. Add mention of data repository in Extpar code repository README file
+
 ## Functional based split of topography generation of GLOBE data
 
 1. Uwe, Jonas: Finalize split by transferring the pre-calculated data (reduced grid) into a file (read/write) to split the application into a pre-processing and remapping part
 2. All: Validate  
+
+Documentation
+1. Update Extpar manual with description of new topography calculation workflow: Section 2.1, Figures 2-4
 
 ## Get a more simple, single Python-script based handling of the trivial interpolation cases 
 
@@ -23,10 +30,19 @@ _Next meeting: March 31st, 2020 - 9:30_
 2. All: Review
 3. All: Roadmap for removing the respective Fortran apps
 
+Documentation:
+1. Update README with clearer explanation of python replacement of Fortran.
+2. Update README.compile_run with correct dependencies and recommended version for dependencies
+3. Update Extpar manual sections 2 and 4
+4. Add python/shell/cdo rules to Development guidelines
+
 ## mmap based disk-cache to lower memory footprint of consistency check
 
 1. Luis: Implement with cases with traditional and new implementation
 2. All: Review and validate functionality and correctness 
+
+Documentation:
+1. Update Extpar manual sections 2 and 4
 
 ## New building
 
@@ -39,3 +55,8 @@ _Next meeting: March 31st, 2020 - 9:30_
 1. Katie: Update and improve documentation with respect to all new developments
 2. Katie: What is the status of a hosting-transfer from github to DKRZ
 3. Katie: Gatekeeping  
+
+## Managing Extpar dependencies
+
+1. Katie: Update testsuite to python 3
+2. Katie/Jonas: Make install-extpar-swstack work for multiple machines (dependent on build system plans)
