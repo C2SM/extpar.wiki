@@ -39,7 +39,8 @@ Documentation:
 
 ## mmap based disk-cache to lower memory footprint of consistency check
 
-1. Luis: Implement with cases with traditional and new implementation: _provided all code up to the extpar programming interface and added to the extpar buid process_
+1. Luis: Implement with cases with traditional and new implementation: 
+   * _provided all code up to the extpar programming interface and added to the extpar buid process_
 2. All: Review and validate functionality and correctness 
 
 Documentation:
@@ -47,8 +48,11 @@ Documentation:
 
 ## New building
 
-1. Luis: Contact Sergey for a review and potential implementation (outsourcing): _Sergey got a tar and is looking into it_
-2. Luis: Provide links to repos Sergey has been transferring: git@gitlab.dkrz.de:dwd-sw/dwd_icon_tools.git, git@gitlab.dkrz.de:icon/icon.git
+1. Luis: Contact Sergey for a review and potential implementation (outsourcing): 
+   * _Sergey got a tar and is looking into it_
+2. Luis: Provide links to repos Sergey has been transferring: 
+   * git@gitlab.dkrz.de:dwd-sw/dwd_icon_tools.git
+   * git@gitlab.dkrz.de:icon/icon.git
 3. Come back to discussion on Wednesday
 
 ## Documentation and reviewing
@@ -60,4 +64,5 @@ Documentation:
 ## Managing Extpar dependencies
 
 1. Katie: Update testsuite to python 3
-2. Katie/Jonas: Make install-extpar-swstack work for multiple machines (dependent on build system plans): **I (Luis) have to pass you on again a new version** 
+2. Katie/Jonas: Make install-extpar-swstack work for multiple machines (dependent on build system plans): 
+   * **I (Luis) have to pass you on again a new version** 
