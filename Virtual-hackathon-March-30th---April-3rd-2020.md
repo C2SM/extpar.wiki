@@ -47,7 +47,7 @@ Documentation:
 
 ## New building
 
-1. Luis: Contact Sergey for a review and potential implementation (outsourcing): Sergey got a tar and is looking into it_
+1. Luis: Contact Sergey for a review and potential implementation (outsourcing): _Sergey got a tar and is looking into it_
 2. Luis: Provide links to repos Sergey has been transferring: git@gitlab.dkrz.de:dwd-sw/dwd_icon_tools.git, git@gitlab.dkrz.de:icon/icon.git
 3. Come back to discussion on Wednesday
 
