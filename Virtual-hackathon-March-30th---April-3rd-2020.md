@@ -28,9 +28,12 @@ Documentation
 
 ## Get a more simple, single Python-script based handling of the trivial interpolation cases 
 
-1. Jonas, Juergen: Pick up the albedo and/or emissivity case for introduction (DONE for albedo)  
-The files can be found in branch "albedo_python" in src_python. Please have a look and make a review.
-The requirements are: python3.6, netCDF4( crashes on Kesch?!). All other modules are standards and should be available on all systems. 
+1. Jonas, Juergen: Pick up the albedo and/or emissivity case for introduction 
+* _extpar_alb_to_buffer is ready to review in branch albedo_python in directory src_python.  
+* _The requirements are 
+-python3.6  
+-netCDF4  
+All other modules are standards and should be available on all systems. 
 2. All: Review
 3. All: Roadmap for removing the respective Fortran apps
 
