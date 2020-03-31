@@ -10,7 +10,7 @@ _Next meeting: April 1st, 2020 - 9:30_
 
 1. Luis: Contact DKRZ about the howto taking into account the 2.5 TB space requirement: 
    * _have send email after the vc to get support, no answer yet_
-2. Jonas, Juergen: work on the directory hierarchy/layout, ASTER data need to be compressed/decompressed on the fly
+2. Jonas, Juergen: work on the directory hierarchy/layout, ASTER data need to be compressed/decompressed on the fly  
 3. All: Review layout and get implemented at DKRZ
 
 Documentation: 
@@ -20,6 +20,7 @@ Documentation:
 ## Functional based split of topography generation of GLOBE data
 
 1. Uwe, Jonas: Finalize split by transferring the pre-calculated data (reduced grid) into a file (read/write) to split the application into a pre-processing and remapping part
+* _write of reduced grid is done
 2. All: Validate  
 
 Documentation
