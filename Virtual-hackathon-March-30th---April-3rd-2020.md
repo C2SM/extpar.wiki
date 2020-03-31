@@ -2,7 +2,7 @@
 
 Participants: Katie (ETHZ), Jonas (ETHZ), Juergen (DWD), Uwe (MPIM), Luis (MPIM)
 
-_Next meeting: March 31st, 2020 - 9:30_
+_Next meeting: April 1st, 2020 - 9:30_
 
 **Remember to branch off develop!**
 
@@ -27,7 +27,8 @@ Documentation
 
 ## Get a more simple, single Python-script based handling of the trivial interpolation cases 
 
-1. Jonas, Juergen: Pick up the albedo and/or emissivity case for introduction
+1. Jonas, Juergen: Pick up the albedo and/or emissivity case for introduction (DONE for albedo)  
+The files can be found in branch "albedo_python" in src_python. Please have a look and make a review  
 2. All: Review
 3. All: Roadmap for removing the respective Fortran apps
 
