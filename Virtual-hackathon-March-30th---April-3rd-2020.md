@@ -22,7 +22,7 @@ Documentation:
 ## Functional based split of topography generation of GLOBE data
 
 1. Uwe, Jonas: Finalize split by transferring the pre-calculated data (reduced grid) into a file (read/write) to split the application into a pre-processing and remapping part
-* write of reduced grid is done
+   * write of reduced grid is done
 2. All: Validate  
 
 Documentation
@@ -31,12 +31,11 @@ Documentation
 ## Get a more simple, single Python-script based handling of the trivial interpolation cases 
 
 1. Jonas, Juergen: Pick up the albedo and/or emissivity case for introduction 
-* extpar_alb_to_buffer is ready to review in branch albedo_python in directory src_python.  
-* The requirements are
-   
--python3.6  
--netCDF4  
-All other modules are standards and should be available on all systems. 
+   * extpar_alb_to_buffer is ready to review in branch albedo_python in directory src_python.  
+   * The requirements are:
+      * python3.6  
+      *netCDF4  
+     All other modules are standards and should be available on all systems. 
 2. All: Review
 3. All: Roadmap for removing the respective Fortran apps
 
