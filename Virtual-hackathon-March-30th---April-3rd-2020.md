@@ -2,7 +2,7 @@
 
 Participants: Katie (ETHZ), Jonas (ETHZ), Juergen (DWD), Uwe (MPIM), Luis (MPIM)
 
-_Next meeting: April 1st, 2020 - 9:30_
+_Next meeting: April 2nd, 2020 - 9:00_
 
 **Remember to branch off develop!**
 
