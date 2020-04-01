@@ -13,7 +13,9 @@ _Next meeting: April 2nd, 2020 - 9:00_
    * _10 TB are available and I know all the required howtos_
    * _There is a restriction of 5 GB max per file_
 2. Jonas, Juergen: work on the directory hierarchy/layout, ASTER data need to be compressed/decompressed on the fly  
+   * _Script to de/compress large files with xz is in repo, can be easily adapted to other compressors (gzip, etc)
 3. All: Review layout and get implemented at DKRZ
+  * _extpar-input-data transfered to DKRZ. Works fine now.
 
 Documentation: 
 1. Add explanation of data repository in Extpar manual section 1.1 
