@@ -13,9 +13,9 @@ _Next meeting: April 2nd, 2020 - 9:00_
    * _10 TB are available and I know all the required howtos_
    * _There is a restriction of 5 GB max per file_
 2. Jonas, Juergen: work on the directory hierarchy/layout, ASTER data need to be compressed/decompressed on the fly  
-   * _Script to de/compress large files with xz is in repo, can be easily adapted to other compressors (gzip, etc)
+   * Script to de/compress large files with xz is in repo, can be easily adapted to other compressors (gzip, etc)
 3. All: Review layout and get implemented at DKRZ
-  * _extpar-input-data transfered to DKRZ. Works fine now.
+   * extpar-input-data transfered to DKRZ. Works fine now.
 
 Documentation: 
 1. Add explanation of data repository in Extpar manual section 1.1 
@@ -24,7 +24,8 @@ Documentation:
 ## Functional based split of topography generation of GLOBE data
 
 1. Uwe, Jonas: Finalize split by transferring the pre-calculated data (reduced grid) into a file (read/write) to split the application into a pre-processing and remapping part
-   * write of reduced grid is done
+   * write of reduced grid is done  
+   *  read routine for reduced grid done
 2. All: Validate  
 
 Documentation
