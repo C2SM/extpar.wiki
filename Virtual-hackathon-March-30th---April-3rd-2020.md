@@ -11,6 +11,7 @@ _Next meeting: April 1st, 2020 - 9:30_
 1. Luis: Contact DKRZ about the howto taking into account the 2.5 TB space requirement: 
    * _have send email after the vc to get support, no answer yet_
    * _ 10 TB are available and I know all the required howtos_
+   * _There is a restriction of 5 GB max per file_
 2. Jonas, Juergen: work on the directory hierarchy/layout, ASTER data need to be compressed/decompressed on the fly  
 3. All: Review layout and get implemented at DKRZ
 
