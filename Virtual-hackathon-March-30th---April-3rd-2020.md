@@ -34,7 +34,7 @@ Documentation
    * extpar_alb_to_buffer is ready to review in branch albedo_python in directory src_python.  
    * The requirements are:
       * python3.6  
-      *netCDF4  
+      * netCDF4  
      All other modules are standards and should be available on all systems. 
 2. All: Review
 3. All: Roadmap for removing the respective Fortran apps
