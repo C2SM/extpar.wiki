@@ -83,4 +83,4 @@ Documentation:
 
 1. Katie: Update testsuite to python 3
 2. Katie/Jonas: Make install-extpar-swstack work for multiple machines (dependent on build system plans): 
-   * **DONE: I (Luis) have to pass you on again a new version** 
+   * _once more: I (Luis) have to update and pass once more a new version** 
