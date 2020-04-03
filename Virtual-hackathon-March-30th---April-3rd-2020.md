@@ -2,7 +2,7 @@
 
 Participants: Katie (ETHZ), Jonas (ETHZ), Juergen (DWD), Uwe (MPIM), Luis (MPIM)
 
-_Next meeting: April 2nd, 2020 - 9:00_
+_Next meeting: April 3rd, 2020 - 9:30_
 
 **Remember to branch off develop!**
 
@@ -17,6 +17,7 @@ _Next meeting: April 2nd, 2020 - 9:00_
    * Script to de/compress large files with xz is in repo, can be easily adapted to other compressors (gzip, etc)
 3. All: Review layout and get implemented at DKRZ
    * **DONE: extpar-input-data transfered to DKRZ. Works fine now.**
+4. Jonas: contact Burkhardt Rockel and inform about status of repository.  
 
 Documentation: 
 1. Add explanation of data repository in Extpar manual section 1.1 
@@ -41,6 +42,7 @@ Documentation
       * netCDF4  
      All other modules are standards and should be available on all systems. 
 2. All: Review
+     * **DONE**
 3. All: Roadmap for removing the respective Fortran apps
 
 Documentation:
@@ -76,11 +78,26 @@ Documentation:
 ## Documentation and reviewing
 
 1. Katie: Update and improve documentation with respect to all new developments
+   * Provided detailed steps of documentation required for each development.  
 2. Katie: What is the status of a hosting-transfer from github to DKRZ
+   * Decision still to be discussed at COSMO scientific committee.  However, we can proceed by
+     setting up an exemplary repository including the Jenkins workflow.  
 3. Katie: Gatekeeping  
 
 ## Managing Extpar dependencies
 
 1. Katie: Update testsuite to python 3
+   * Branch created (testsuite-python3) with updated code.  Does not currently run on Mistral, but it seems to make sense to wait until the new build system is in place before figuring it out.  
 2. Katie/Jonas: Make install-extpar-swstack work for multiple machines (dependent on build system plans): 
    * _once more: I (Luis) have to update and pass once more a new version** 
+
+## ECCI landuse dataset
+1. Jürgen: provide code with new landuse categories
+* **DONE**
+2. Katie: review code and merge into develop
+3. Jürgen, Jonas: put dataset into the Extpar data repository.  
+
+## Interdependencies of above defined tasks:
+1. Sergey provides a new build system, including dependencies for all machines with Options files currently in repository.
+2. Then, testsuite-python3 branch can be fixed and merged, with proper python version set by build configuration.
+3. Then, feature-libcdi branch can be fixed and merged, with cdi library location set by build configuration.  
