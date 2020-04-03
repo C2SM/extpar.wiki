@@ -18,6 +18,7 @@ _Next meeting: April 3rd, 2020 - 9:30_
 3. All: Review layout and get implemented at DKRZ
    * **DONE: extpar-input-data transfered to DKRZ. Works fine now.**
 4. Jonas: contact Burkhardt Rockel and inform about status of repository.  
+   * Added Burkhard to group extpar-data
 
 Documentation: 
 1. Add explanation of data repository in Extpar manual section 1.1 
@@ -57,6 +58,7 @@ Documentation:
    * _provided all code up to the extpar programming interface and added to the extpar build process_
    * _wrote python tool replacing the old scheme by a switchable version with the new scheme_
    * _code compiles, logical switch introduced_
+   * _updated/merged to new build environment, one more problem pending with Sergey_
 2. All: Review and validate functionality and correctness 
 
 Documentation:
@@ -70,6 +72,8 @@ Documentation:
    * _implementation finished_
    * _adapt option snippets to callable configure wrapper scripts_
    * _another update of install... is required, for installing libcdi_
+   * _and again another update for the install... script required, done and tested_
+   * _a problem is pending for Sergey_ 
 2. Luis: Provide links to repos Sergey has been transferring: 
    * git@gitlab.dkrz.de:dwd-sw/dwd_icon_tools.git
    * git@gitlab.dkrz.de:icon/icon.git
@@ -82,6 +86,8 @@ Documentation:
 2. Katie: What is the status of a hosting-transfer from github to DKRZ
    * Decision still to be discussed at COSMO scientific committee.  However, we can proceed by
      setting up an exemplary repository including the Jenkins workflow.  
+   * _had to answer a lot of questions triggered by Jean-Marie in supporting the case_
+   * _a test repo (read only) is available under git@gitlab.dkrz.de:cosmo-sw/extpar.git - it is mirrored once per hour as long as my computer is running_ 
 3. Katie: Gatekeeping  
 
 ## Managing Extpar dependencies
@@ -89,11 +95,12 @@ Documentation:
 1. Katie: Update testsuite to python 3
    * Branch created (testsuite-python3) with updated code.  Does not currently run on Mistral, but it seems to make sense to wait until the new build system is in place before figuring it out.  
 2. Katie/Jonas: Make install-extpar-swstack work for multiple machines (dependent on build system plans): 
-   * _once more: I (Luis) have to update and pass once more a new version** 
+   * ** yet another update necessary: I (Luis) have to update and pass once more a new version** 
 
 ## ECCI landuse dataset
 1. Jürgen: provide code with new landuse categories
-* **DONE**
+   * **DONE**
+   * _Question: have you been adding the raw data processing to the respective extpar directory?_
 2. Katie: review code and merge into develop
 3. Jürgen, Jonas: put dataset into the Extpar data repository.  
 
