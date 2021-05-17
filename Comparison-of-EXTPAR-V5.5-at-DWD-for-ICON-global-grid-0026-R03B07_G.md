@@ -4,13 +4,15 @@
 
 `EDZW 20200917 icon_extpar_0026_R03B07_G_20200917_tiles.nc`
 
-### Difference of quantities using ncdiff:
+### Difference of some quantities using ncdiff:
 
 ![](https://user-images.githubusercontent.com/29729271/118484569-ab3d8a80-b717-11eb-8beb-c1c8a14ae0c0.png)
 
-### Images ICON global grid 0026 R03B07_G EDZW 20200917
+### Some images of ICON global grid 0026 R03B07_G EDZW 20200917
 
 ![Images ICON global grid 0026 R03B07_G EDZW 20200917 ](https://user-images.githubusercontent.com/29729271/118484952-19824d00-b718-11eb-9840-fda59ec809c6.jpg)### ### 
 
-### Images ICON global grid 0026 R03B07_G V5.5
+### Some images of ICON global grid 0026 R03B07_G V5.5
+
+
 
