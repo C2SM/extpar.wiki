@@ -6,4 +6,5 @@ Comparison of extpar files:
 
 Difference of quantities using ncdiff:
 
-![](![grafik](https://user-images.githubusercontent.com/29729271/118484478-8cd78f00-b717-11eb-984f-dc58d61ab8d6.png))
+![](![Bildschirmfoto 2021-05-17 um 13 52 40](https://user-images.githubusercontent.com/29729271/118484569-ab3d8a80-b717-11eb-8beb-c1c8a14ae0c0.png))
+
