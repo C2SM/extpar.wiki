@@ -6,3 +6,4 @@ Comparison of extpar files:
 
 Difference of quantities using ncdiff:
 
+![](![grafik](https://user-images.githubusercontent.com/29729271/118484478-8cd78f00-b717-11eb-984f-dc58d61ab8d6.png))
