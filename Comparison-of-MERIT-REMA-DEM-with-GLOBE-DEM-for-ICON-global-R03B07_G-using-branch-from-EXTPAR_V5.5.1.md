@@ -38,3 +38,4 @@ To use MERIT/REMA in EXTPAR above V5.5. the namelist switch **itopo_type = 3** w
 
 ## Results
 
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_1](https://user-images.githubusercontent.com/29729271/123593578-f5259000-d7ee-11eb-8603-6dec0921f645.png)
