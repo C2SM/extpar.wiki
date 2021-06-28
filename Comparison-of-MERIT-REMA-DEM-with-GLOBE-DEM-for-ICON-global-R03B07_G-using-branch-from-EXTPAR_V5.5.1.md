@@ -1,3 +1,5 @@
+## Introduction
+
 MERIT is a multi-error-removed improved DEM (http://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM/). Together with the reference elevation model of Antarctica (REMA - https://www.pgc.umn.edu/data/rema/), processed by Bundesamt für Kartographie und Geodäsie (BKG) it provides a global DEM dataset in 90m resolution.
 
 To use MERIT/REMA in EXTPAR above V5.5. the namelist switch **itopo_type = 3** was introduced. The namelist for DEM data processing in EXTPAR using the global data of MERIT/REMA is given below. Using the batch system on ``rcl.dwd.de`` with 16 Open-MP processes, it takes about 2 hours to process the global data for grid ``0026_R03B07_G``.
@@ -35,3 +37,4 @@ To use MERIT/REMA in EXTPAR above V5.5. the namelist switch **itopo_type = 3** w
 ``/``
 
 ## Results
+
