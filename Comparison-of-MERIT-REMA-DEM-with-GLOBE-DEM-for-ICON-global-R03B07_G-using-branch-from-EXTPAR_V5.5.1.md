@@ -38,4 +38,15 @@ To use MERIT/REMA in EXTPAR above V5.5. the namelist switch **itopo_type = 3** w
 
 ## Results
 
+Comparison of orography parameters ``topography_c``, ``SSO_SIGMA``, for GLOBE-DEM (left) and MERIT/REMA-DEM (right).
+
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_2](https://user-images.githubusercontent.com/29729271/123593985-682f0680-d7ef-11eb-862c-8723ddca9955.png)
+
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_6](https://user-images.githubusercontent.com/29729271/123593970-649b7f80-d7ef-11eb-95de-b4db4a53ee7b.png)
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_5](https://user-images.githubusercontent.com/29729271/123593975-65ccac80-d7ef-11eb-8a51-6a61c65b10af.png)
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_4](https://user-images.githubusercontent.com/29729271/123593979-66fdd980-d7ef-11eb-99bb-01fd38304fd4.png)
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_3](https://user-images.githubusercontent.com/29729271/123593982-67967000-d7ef-11eb-92a8-80ec9c47b82e.png)
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_2](https://user-images.githubusercontent.com/29729271/123593985-682f0680-d7ef-11eb-862c-8723ddca9955.png)
+
+
 ![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_1](https://user-images.githubusercontent.com/29729271/123593578-f5259000-d7ee-11eb-8603-6dec0921f645.png)
