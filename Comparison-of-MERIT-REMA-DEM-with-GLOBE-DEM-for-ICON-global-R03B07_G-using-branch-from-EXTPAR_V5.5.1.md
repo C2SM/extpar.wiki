@@ -2,7 +2,7 @@ MERIT is a multi-error-removed improved DEM (http://hydro.iis.u-tokyo.ac.jp/~yam
 
 To use MERIT/REMA in EXTPAR above V5.5. the namelist switch **itopo_type = 3** was introduced. 
 
-``&oro_runcontrol
+``&oro_runcontrol``
 lcompute_sgsl = .FALSE.
 /
 &orography_io_extpar
