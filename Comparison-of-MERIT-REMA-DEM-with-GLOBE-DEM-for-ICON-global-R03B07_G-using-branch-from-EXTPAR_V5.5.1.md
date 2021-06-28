@@ -12,9 +12,9 @@ To use MERIT/REMA in EXTPAR above V5.5. the namelist switch **itopo_type = 3** w
 
 ``&orography_io_extpar``
 
-``  orography_buffer_file = 'topography_BUFFER_MERIT2.nc'``
+``  orography_buffer_file = 'topography_BUFFER.nc'``
 
-``  orography_output_file = 'topography_ICON_MERIT2.nc'``
+``  orography_output_file = 'topography_OUTPUT.nc'``
 
 ``/``
 
