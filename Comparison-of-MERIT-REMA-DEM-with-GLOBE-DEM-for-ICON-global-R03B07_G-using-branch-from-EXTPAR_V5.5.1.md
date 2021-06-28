@@ -55,7 +55,7 @@ Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``
 
 ![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_5](https://user-images.githubusercontent.com/29729271/123593975-65ccac80-d7ef-11eb-8a51-6a61c65b10af.png)
 
-### Difference MERIT/REMA to GLOBE from ``ncdiff`` and ``cdo``
+### Difference MERIT/REMA to GLOBE from ``ncdiff`` and ``cdo`` and corresponding images
 
 ![Bildschirmfoto 2021-06-28 um 09 20 12](https://user-images.githubusercontent.com/29729271/123596185-1dfb5480-d7f2-11eb-91a1-dede73f414ff.png)
 
