@@ -3,11 +3,11 @@ MERIT is a multi-error-removed improved DEM (http://hydro.iis.u-tokyo.ac.jp/~yam
 To use MERIT/REMA in EXTPAR above V5.5. the namelist switch **itopo_type = 3** was introduced. 
 
 ``&oro_runcontrol``
-lcompute_sgsl = .FALSE.
-/
-&orography_io_extpar
-  orography_buffer_file = 'topography_BUFFER_MERIT2.nc'
-  orography_output_file = 'topography_ICON_MERIT2.nc'
+``lcompute_sgsl = .FALSE.``
+``/``
+``&orography_io_extpar``
+``  orography_buffer_file = 'topography_BUFFER_MERIT2.nc'``
+``  orography_output_file = 'topography_ICON_MERIT2.nc'``
 /
 &orography_raw_data
  itopo_type = 3
