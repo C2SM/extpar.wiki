@@ -19,3 +19,13 @@ To use MERIT/REMA in EXTPAR above V5.5.1 the namelist switch **itopo_type = 3** 
 ``  orography_output_file = 'topography_OUTPUT.nc'``
 
 ``/``
+
+&orography_raw_data
+ itopo_type = 3
+ lsso_param = .TRUE.
+ lsubtract_mean_slope = .FALSE.
+ raw_data_orography_path = '/hpc/uwork/jhelmert/MERIT_TEST_LAM/'
+ ntiles_column = 2
+ ntiles_row = 1
+ topo_files = 'MERIT_N60-N30_W030-E000.nc4' 'MERIT_N60-N30_E000-E030.nc4' 
+/
