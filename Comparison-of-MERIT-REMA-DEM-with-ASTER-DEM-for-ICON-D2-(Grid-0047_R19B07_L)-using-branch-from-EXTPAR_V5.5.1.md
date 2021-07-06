@@ -37,3 +37,15 @@ To use MERIT/REMA in EXTPAR above V5.5.1 the namelist switch **itopo_type = 3** 
  ``topo_files = 'MERIT_N60-N30_W030-E000.nc4' 'MERIT_N60-N30_E000-E030.nc4' ``
 
 ``/``
+
+## Results
+
+Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``, ``SSO_THETA``, ``SSO_OROMIN``, ``Z0`` for GLOBE-DEM (left) and MERIT/REMA-DEM (right).
+
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_6](https://user-images.githubusercontent.com/29729271/123593970-649b7f80-d7ef-11eb-95de-b4db4a53ee7b.png)
+
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_3](https://user-images.githubusercontent.com/29729271/123593982-67967000-d7ef-11eb-92a8-80ec9c47b82e.png)
+
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_2](https://user-images.githubusercontent.com/29729271/123593985-682f0680-d7ef-11eb-862c-8723ddca9955.png)
+
+![external_parameter_icon_icon_grid_0026_R03B07_G_tiles_FULL_4](https://user-images.githubusercontent.com/29729271/123593979-66fdd980-d7ef-11eb-99bb-01fd38304fd4.png)
