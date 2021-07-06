@@ -40,7 +40,7 @@ To use MERIT/REMA in EXTPAR above V5.5.1 the namelist switch **itopo_type = 3** 
 
 ## Results
 
-Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``, ``SSO_THETA``, ``SSO_OROMIN``, ``Z0`` for GLOBE-DEM (left) and MERIT/REMA-DEM (right).
+Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``, ``SSO_THETA``, ``SSO_OROMIN``, ``Z0`` for ASTER-DEM (left) and MERIT/REMA-DEM (right).
 
 
 ![external_parameter_icon_icon_grid_0047_R19B07_L_tiles_FULL_6](https://user-images.githubusercontent.com/29729271/124582961-d5c3de00-de52-11eb-82d7-e0c2aad74943.png)
@@ -55,7 +55,7 @@ Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``
 
 ![external_parameter_icon_icon_grid_0047_R19B07_L_tiles_FULL_5](https://user-images.githubusercontent.com/29729271/124582971-d8263800-de52-11eb-98b5-ce18e57eec40.png)
 
-### Difference MERIT/REMA to GLOBE from ``ncdiff`` and ``cdo`` and corresponding images
+### Difference MERIT/REMA to ASTER from ``ncdiff`` and ``cdo`` and corresponding images
 
 ![Bildschirmfoto 2021-07-06 um 12 41 34](https://user-images.githubusercontent.com/29729271/124587146-977ced80-de57-11eb-8afd-9b38d0174fc5.png)
 
