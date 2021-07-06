@@ -51,3 +51,8 @@ Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``
 
 ![external_parameter_icon_icon_grid_0047_R19B07_L_tiles_FULL_4](https://user-images.githubusercontent.com/29729271/124582982-da889200-de52-11eb-8de8-f2a526568952.png)
 
+![external_parameter_icon_icon_grid_0047_R19B07_L_tiles_FULL_1](https://user-images.githubusercontent.com/29729271/124583685-9fd32980-de53-11eb-8594-a31fd7f08691.png)
+
+![external_parameter_icon_icon_grid_0047_R19B07_L_tiles_FULL_5](https://user-images.githubusercontent.com/29729271/124582971-d8263800-de52-11eb-98b5-ce18e57eec40.png)
+
+
