@@ -2,9 +2,9 @@
 
 A new digital elevation model (DEM) data set MERIT/REMA for use in EXTPAR and ICON has been implemented based on work by MPI Hamburg (MERIT, REMA processing),  BKG - Bundesamt für Kartographie und Geodäsie (REMA processing for use together with MERIT), and DWD (EXTPAR software modification).
 
-MERIT is a multi-error-removed improved DEM (http://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM/) provided in tiles of 30deg size. Together with the reference elevation model of Antarctica (REMA - https://www.pgc.umn.edu/data/rema/), processed by Bundesamt für Kartographie und Geodäsie (BKG) it provides a global DEM dataset in 90m resolution, which is an improvement compared to the -60 -- 60 deg latitude existing former used Hi-Res DEM data from ASTER (30m resolution - https://asterweb.jpl.nasa.gov/gdem.asp)
+MERIT is a multi-error-removed improved DEM (http://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM/) provided in tiles of 30deg size. Together with the reference elevation model of Antarctica (REMA - https://www.pgc.umn.edu/data/rema/), processed by Bundesamt für Kartographie und Geodäsie (BKG) it provides a global DEM dataset in 90m resolution, which is an coverage improvement compared to the -60 -- 60 deg latitude existing former used Hi-Res DEM data from ASTER (30m resolution - https://asterweb.jpl.nasa.gov/gdem.asp)
 
-To use MERIT/REMA in EXTPAR above V5.5.1 the namelist switch **itopo_type = 3** was introduced. The namelist for DEM data processing in EXTPAR using the global data of MERIT/REMA is given below. Using the batch system on ``rcl.dwd.de`` with 16 Open-MP processes, it takes about 2 hours to process the global data for grid ``0026_R03B07_G``.
+To use MERIT/REMA in EXTPAR above V5.5.1 the namelist switch **itopo_type = 3** was introduced. The namelist for DEM data processing in EXTPAR using the data of MERIT/REMA for ICON-D2 domain is given below. 
 
 ``&oro_runcontrol``
 
