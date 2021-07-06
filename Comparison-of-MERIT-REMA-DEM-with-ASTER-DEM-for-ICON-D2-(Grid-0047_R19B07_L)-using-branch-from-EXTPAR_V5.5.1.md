@@ -59,9 +59,12 @@ Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``
 
 ![Bildschirmfoto 2021-06-28 um 09 20 12](https://user-images.githubusercontent.com/29729271/123596185-1dfb5480-d7f2-11eb-91a1-dede73f414ff.png)
 
-![diff_merit_globe_8](https://user-images.githubusercontent.com/29729271/123595586-5f3f3480-d7f1-11eb-9bdd-e39937cd5ca2.png)
-![diff_merit_globe_5](https://user-images.githubusercontent.com/29729271/123595601-636b5200-d7f1-11eb-8efb-2a33abeb28d3.png)
-![diff_merit_globe_4](https://user-images.githubusercontent.com/29729271/123595604-6403e880-d7f1-11eb-93ac-41601161c33a.png)
-![diff_merit_globe_6](https://user-images.githubusercontent.com/29729271/123595599-62d2bb80-d7f1-11eb-87a1-fd545ee64174.png)
-![diff_merit_globe_3](https://user-images.githubusercontent.com/29729271/123595606-649c7f00-d7f1-11eb-9845-27c8737540ea.png)
-![diff_merit_globe_7](https://user-images.githubusercontent.com/29729271/123595594-623a2500-d7f1-11eb-94b5-a3403aea8a27.png)
+![diff_merit_orig_8](https://user-images.githubusercontent.com/29729271/124585091-423fdc80-de55-11eb-9852-e6fa3834dabe.png)
+![diff_merit_orig_5](https://user-images.githubusercontent.com/29729271/124585105-45d36380-de55-11eb-9e20-5760fc39d92a.png)
+![diff_merit_orig_4](https://user-images.githubusercontent.com/29729271/124585108-466bfa00-de55-11eb-9f1c-6cb1627bf485.png)
+![diff_merit_orig_6](https://user-images.githubusercontent.com/29729271/124585098-4409a000-de55-11eb-9d58-b4e99c65a905.png)
+![diff_merit_orig_3](https://user-images.githubusercontent.com/29729271/124585112-47049080-de55-11eb-8cde-2bbd03cb4cd9.png)
+![diff_merit_orig_7](https://user-images.githubusercontent.com/29729271/124585096-42d87300-de55-11eb-90f8-99ffb03196d2.png)
+
+
+
