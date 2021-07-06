@@ -55,4 +55,13 @@ Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``
 
 ![external_parameter_icon_icon_grid_0047_R19B07_L_tiles_FULL_5](https://user-images.githubusercontent.com/29729271/124582971-d8263800-de52-11eb-98b5-ce18e57eec40.png)
 
+### Difference MERIT/REMA to GLOBE from ``ncdiff`` and ``cdo`` and corresponding images
 
+![Bildschirmfoto 2021-06-28 um 09 20 12](https://user-images.githubusercontent.com/29729271/123596185-1dfb5480-d7f2-11eb-91a1-dede73f414ff.png)
+
+![diff_merit_globe_8](https://user-images.githubusercontent.com/29729271/123595586-5f3f3480-d7f1-11eb-9bdd-e39937cd5ca2.png)
+![diff_merit_globe_5](https://user-images.githubusercontent.com/29729271/123595601-636b5200-d7f1-11eb-8efb-2a33abeb28d3.png)
+![diff_merit_globe_4](https://user-images.githubusercontent.com/29729271/123595604-6403e880-d7f1-11eb-93ac-41601161c33a.png)
+![diff_merit_globe_6](https://user-images.githubusercontent.com/29729271/123595599-62d2bb80-d7f1-11eb-87a1-fd545ee64174.png)
+![diff_merit_globe_3](https://user-images.githubusercontent.com/29729271/123595606-649c7f00-d7f1-11eb-9845-27c8737540ea.png)
+![diff_merit_globe_7](https://user-images.githubusercontent.com/29729271/123595594-623a2500-d7f1-11eb-94b5-a3403aea8a27.png)
