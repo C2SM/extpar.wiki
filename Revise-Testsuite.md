@@ -24,6 +24,16 @@
 
 ## Albedo
 
+### ialb_type == 1 (total albedo)
+I2
+C1, C7
+IR2B4
+
+## ialb_type == 2 (soil albedo)
+CLM
+IE
+## ialb_type == 3 (as 1, but w/o NI and UV)
+CIL
 
 ## Aerosol
 
