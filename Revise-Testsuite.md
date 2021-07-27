@@ -31,8 +31,8 @@ IR2B4
 
 ### ialb_type == 2 (soil albedo)
 CLM
-IE
 ### ialb_type == 3 (as 1, but w/o NI and UV)
+IE
 CIL
 
 ## Aerosol
