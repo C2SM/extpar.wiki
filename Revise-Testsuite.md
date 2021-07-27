@@ -4,7 +4,6 @@
    - 12km_globe [CLM]
 
 ### dwd
-   - cde2_globe [C2]
    - icon_d2 [I2]
    - icon_ecci [IE]
 
@@ -19,14 +18,14 @@
    - icon_r2b4 [IR2B4]
 
 ### intel
-   - C2, I2
+   - I2
    - C1, C7
    - IR2B4
 
 ## Aerosol
 
 ### iaot_type == 1 (Tegen)
-C2, I2,
+I2,
 C1, C7
 IR2B4
 
