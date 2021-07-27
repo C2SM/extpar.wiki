@@ -22,6 +22,9 @@
    - C1, C7
    - IR2B4
 
+## Albedo
+
+
 ## Aerosol
 
 ### iaot_type == 1 (Tegen)
