@@ -26,8 +26,7 @@
 ## Aerosol
 
 ### iaot_type == 1 (Tegen)
-C2, I2, IE
-CIL
+C2, I2,
 C1, C7
 IR2B4
 
@@ -35,7 +34,8 @@ IR2B4
 CLM
 
 ### iaot_type == 3 (MACC-II)
--
+IE
+CIL (processed datased)
 
 ### iaot_type == 4 (MACv)
 -
