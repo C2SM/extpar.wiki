@@ -1,4 +1,4 @@
-An ICON grid at 2km resolution (R19B07) over Andes has been used to compare orography from different datasets, i.e. GLOBE (1km), ASTER (30m), and MERIT (90m).
+An ICON grid at 2km resolution (R19B07) over Andes has been used to compare orography from different datasets, i.e. ASTER (30m), MERIT (90m), GLOBE (1km).
 
 ![ICON R19B07 domain](https://user-images.githubusercontent.com/29729271/135655024-f601af4b-bba9-474c-92a2-a2b7ed4f0366.png)
 
