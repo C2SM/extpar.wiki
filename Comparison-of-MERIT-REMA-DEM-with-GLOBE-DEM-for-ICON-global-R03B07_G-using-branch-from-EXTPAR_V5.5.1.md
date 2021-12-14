@@ -70,7 +70,7 @@ Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``
 
 # Update 2021_12_14
 
-DEM data were new processed by Astrid Schöne (DWD) based on ArcGIS system in order to achieve a coverage from -90deg to -60 degN and to be able to create 30deg tiles of the DEM with 36000x36000 grid points.
+DEM data were new processed by Astrid Schöne (DWD) based on ArcGIS system in order to achieve a coverage from -90deg to -60 degN and to be able to create 30deg tiles of the DEM with 36000x36000 grid points and a latitude increment of -8.3333333333333339E-004 deg over the whole globe.
 
 The output the EXTPAR module for orography is now 
 
