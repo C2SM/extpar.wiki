@@ -68,6 +68,9 @@ Comparison of orography parameters ``topography_c``, ``SSO_STDH``, ``SSO_SIGMA``
 ![diff_merit_globe_3](https://user-images.githubusercontent.com/29729271/123595606-649c7f00-d7f1-11eb-9845-27c8737540ea.png)
 ![diff_merit_globe_7](https://user-images.githubusercontent.com/29729271/123595594-623a2500-d7f1-11eb-94b5-a3403aea8a27.png)
 
+# Update 2021_12_14
+
+DEM data were new processed by Astrid Schöne (DWD) based on ArcGIS system in order to achieve a coverage from -90deg to -60 degN and to be able to create 30deg tiles of the DEM with 36000x36000 grid points.
 
 
 
