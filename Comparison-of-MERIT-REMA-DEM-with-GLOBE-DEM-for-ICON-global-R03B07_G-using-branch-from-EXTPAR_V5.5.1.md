@@ -93,5 +93,15 @@ The output the EXTPAR module for orography is now
     REMA_BKG_S60-S90_E150-E180.nc4 Tile<88>  -60.0  -90.0  150.0  180.0 36000 36000  0.000833-.000833
   Latitude increment for MERIT data, dlat =   -8.3333333333333339E-004
 
+The differences of orography variables between GLOBE DEM and MERIT/REMA are now:
 
+    -1 :       Date     Time   Level Gridsize    Miss :     Minimum        Mean     Maximum : Parameter nam
+     1 : 0000-00-00 00:00:00       0  2949120       0 :    -0.99964   -0.048732     0.99989 : SSO_GAMMA
+     2 : 0000-00-00 00:00:00       0  2949120       0 :     -2931.0     -14.511      3020.2 : SSO_OROMAX
+     3 : 0000-00-00 00:00:00       0  2949120       0 :     -1683.0      5.4941      2381.8 : SSO_OROMIN
+     4 : 0000-00-00 00:00:00       0  2949120       0 :    -0.56932   -0.012465     0.37873 : SSO_SIGMA
+     5 : 0000-00-00 00:00:00       0  2949120       0 :     -675.74     -1.2133      873.37 : SSO_STDH
+     6 : 0000-00-00 00:00:00       0  2949120       0 :     -3.1388   0.0049630      3.1369 : SSO_THETA
+     7 : 0000-00-00 00:00:00       0  2949120       0 :     -8.7307  -0.0063733      8.9965 : Z0
+     8 : 0000-00-00 00:00:00       0  2949120       0 :     -2093.3     0.83527      2214.8 : topography_c
 
