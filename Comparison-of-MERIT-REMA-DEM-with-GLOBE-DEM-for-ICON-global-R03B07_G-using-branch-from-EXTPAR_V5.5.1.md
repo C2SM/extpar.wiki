@@ -105,3 +105,12 @@ The differences of orography variables between GLOBE DEM and MERIT/REMA are now:
      7 : 0000-00-00 00:00:00       0  2949120       0 :     -8.7307  -0.0063733      8.9965 : Z0
      8 : 0000-00-00 00:00:00       0  2949120       0 :     -2093.3     0.83527      2214.8 : topography_c
 
+![ncdiff_ORIG_MERIT_MPI_3](https://user-images.githubusercontent.com/29729271/145965407-992633ce-b8d6-4649-9501-7f0a4fb76e73.png)
+![ncdiff_ORIG_MERIT_MPI_1](https://user-images.githubusercontent.com/29729271/145965426-e00335c1-830b-402f-af01-ac03c0d2ea9e.png)
+![ncdiff_ORIG_MERIT_MPI_7](https://user-images.githubusercontent.com/29729271/145965438-df7dd522-99d3-4252-8b6a-ebb61846fcf0.png)
+![ncdiff_ORIG_MERIT_MPI_5](https://user-images.githubusercontent.com/29729271/145965449-f967829c-b1e2-4189-b942-3e3c52fd22
+![ncdiff_ORIG_MERIT_MPI_4](https://user-images.githubusercontent.com/29729271/145965482-031c2644-d56b-4314-b900-28405853bb38.png)
+b6.png)
+![ncdiff_ORIG_MERIT_MPI_0](https://user-images.githubusercontent.com/29729271/145965496-9824ecbc-4d22-4c7a-85e0-010dbe837812.png)
+![ncdiff_ORIG_MERIT_MPI_6](https://user-images.githubusercontent.com/29729271/145965471-1f684ba4-25ae-4fea-b8ac-8d532df38f04.png)
+![ncdiff_ORIG_MERIT_MPI_2](https://user-images.githubusercontent.com/29729271/145965461-a79c8a62-0381-49da-b401-89d30e29c0a1.png)
