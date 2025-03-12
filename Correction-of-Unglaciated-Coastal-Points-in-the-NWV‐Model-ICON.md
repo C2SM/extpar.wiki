@@ -1,6 +1,6 @@
 In the ICON physiographic data of Antarctica, a notable update was made to improve the representation of coastal regions. Specifically, the correction addressed the classification of unglaciated coastal points along the Antarctic continent.
 
-Prior to this adjustment, some coastal areas in the model were inaccurately represented as glaciated, despite local observational data indicating the absence of ice in those regions. This misalignment stemmed used data sets in the model's initial physiographic dataset processor EXTPAR. By post-processing the data to better reflect the true extent of unglaciated zones—such as rocky outcrops and ice-free coastal plains—the updated model achieved improved consistency with ground-based observations and satellite measurements.
+Prior to this adjustment, some coastal areas in the model were inaccurately represented as glaciated, despite local observational data indicating the absence of ice in those regions. This misalignment stemmed used data sets in the model's initial physiographic dataset processor EXTPAR. By post-processing the data to better reflect the true extent of unglaciated zones—such as rocky outcrops and ice-free coastal plains—the updated model achieved improved consistency with ground-based observations.
 
 The preprocessing in the ICON model (G. Zängl):
 
