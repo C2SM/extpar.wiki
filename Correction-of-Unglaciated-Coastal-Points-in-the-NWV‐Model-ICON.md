@@ -1,54 +1,78 @@
-In the ICON physiographic data of Antarctica, a notable update was made to improve the representation of coastal regions. Specifically, the correction addressed the classification of unglaciated coastal points along the Antarctic continent.
+In the physiographic data of the ICON model for Antarctica, a significant update was implemented to enhance the representation of coastal regions. Specifically, the correction targeted the classification of unglaciated coastal points along the Antarctic continent.
 
-Prior to this adjustment, some coastal areas in the model were inaccurately represented as glaciated, despite local observational data indicating the absence of ice in those regions. This misalignment stemmed used data sets in the model's initial physiographic dataset processor EXTPAR. By post-processing the data to better reflect the true extent of unglaciated zones—such as rocky outcrops and ice-free coastal plains—the updated model achieved improved consistency with ground-based observations.
+## Background of the Adjustment
 
-The preprocessing in the ICON model (G. Zängl):
+Prior to this update, certain coastal areas in the model were inaccurately classified as glaciated, despite local observational data indicating the absence of ice in these regions. This misalignment originated from the datasets initially used in the model’s physiographic data processor, EXTPAR. By post-processing the data to more accurately reflect the true extent of unglaciated zones—such as rocky outcrops and ice-free coastal plains—the updated model achieved greater consistency with ground-based observations.
+## Technical Implementation
 
-                     ! Test: reset partial land points along Antarctic coast from glacier to bare soil
-                     IF (p_patch(jg)%cells%center(jc,jb)%lat*rad2deg < -60._wp .AND. &
-                         ext_data(jg)%atm%fr_land(jc,jb) < 0.95_wp             .AND. &
-                          ext_data(jg)%atm%topography_c(jc,jb) < 100._wp )     THEN
-                       ext_data(jg)%atm%lc_class_t(jc,jb,i_lu) = ext_data(jg)%atm%i_lc_bare_soil
-                       ext_data(jg)%atm%fr_glac(jc,jb)     = 0._wp
-                       ext_data(jg)%atm%soiltyp(jc,jb)  = 2
-                       ext_data(jg)%atm%soiltyp_t(jc,jb,i_lu)  = 2
-                     ENDIF 
+The preprocessing in the ICON model (developed by G. Zängl) was originally implemented as follows:
 
-was moved to the EXTPAR consistency check by:
+`! Test: Reset partial land points along the Antarctic coast from glacier to bare soil`
 
-!------------------------------------------------------------------------------------------
+`IF (p_patch(jg)%cells%center(jc,jb)%lat*rad2deg < -60._wp .AND. &`
 
-!------------- soil data consistency ------------------------------------------------------
+    `ext_data(jg)%atm%fr_land(jc,jb) < 0.95_wp             .AND. &`
 
-!------------------------------------------------------------------------------------------
+    `ext_data(jg)%atm%topography_c(jc,jb) < 100._wp )     THEN`
+
+  `ext_data(jg)%atm%lc_class_t(jc,jb,i_lu) = ext_data(jg)%atm%i_lc_bare_soil`
+
+  `ext_data(jg)%atm%fr_glac(jc,jb)     = 0._wp`
+
+  `ext_data(jg)%atm%soiltyp(jc,jb)  = 2`
+
+  `ext_data(jg)%atm%soiltyp_t(jc,jb,i_lu)  = 2`
+
+`ENDIF`
+
+This logic was later moved to the EXTPAR consistency check:
+
+`!------------------------------------------------------------------------------------------`
+
+`!------------- Soil data consistency ------------------------------------------------------`
+
+`!------------------------------------------------------------------------------------------`
+
+`DO k=1,tg%ke`
+
+  `DO j=1,tg%je`
+
+    `DO i=1,tg%ie`
+
+     `IF (lat_geo(i,j,k) < -60._wp     .AND. &`
+
+         `fr_land_lu(i,j,k)  < 0.95_wp .AND. &`
+
+         `hh_topo(i,j,k) < 100._wp  ) THEN`
+
+       `lu_class_fraction(i,j,k,ilu_bare_soil) = lu_class_fraction(i,j,k,ilu_bare_soil) + &`
+
+          `lu_class_fraction(i,j,k,ilu_snow_ice) ! Add always wrong ice fraction to bare soil`
+
+       `lu_class_fraction(i,j,k,ilu_snow_ice) = 0._wp`
+
+       `soiltype_fao(i,j,k) = 2`
+
+     `END IF`
+
+    `END DO`
+
+  `END DO`
+
+`END DO`
 
 
-  DO k=1,tg%ke
+## Differences in Albedo, Land Use Classes, and Soil Type
 
-      DO j=1,tg%je
+The adjustment resulted in noticeable differences across several parameters:
 
-        DO i=1,tg%ie
+   **Albedo:** The reclassification from glaciated to unglaciated surfaces (e.g., bare soil) altered the albedo, as ice has a higher reflectivity than rocky or earthy surfaces.
 
-         IF (lat_geo(i,j,k) < -60._wp     .AND. &
+   **Land Use Classes:** The land use class shifted from "snow/ice" (ilu_snow_ice) to "bare soil" (ilu_bare_soil), providing a more accurate representation of actual surface conditions.
 
-             fr_land_lu(i,j,k)  < 0.95_wp .AND. &
+   **Soil Type:** The soil type was set to a value of 2 (corresponding to a specific soil type per FAO classification), better reflecting the physical properties of unglaciated soil.
 
-             hh_topo(i,j,k) < 100._wp  ) THEN
+These changes enhance the model’s accuracy near coastal areas and improve its alignment with real-world observations.
 
-         lu_class_fraction(i,j,k,ilu_bare_soil) = lu_class_fraction(i,j,k,ilu_bare_soil) + &
-
-            lu_class_fraction(i,j,k,ilu_snow_ice) ! add always wrong ice frac to bare soil
-
-         lu_class_fraction(i,j,k,ilu_snow_ice) = 0._wp
-
-         soiltype_fao(i,j,k) = 2
-
-        END IF
-
-        END DO
-
-     END DO
-
-  END DO
 
 
