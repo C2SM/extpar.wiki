@@ -16,3 +16,92 @@ The preprocessing in the ICON model (G. Zängl):
 
 was moved to the EXTPAR consistency check by:
 
+!------------------------------------------------------------------------------------------
+
+!------------- soil data consistency ------------------------------------------------------
+
+!------------------------------------------------------------------------------------------
+
+ 
+
+  !undef_soiltype   = 0 ! \TODO read undef_soiltype from netcdf file (_Fill_Value)
+
+  !default_soiltype = 5 ! default soil type loam
+
+  !soiltype_ice     = 1   !< soiltype for ice
+
+  !soiltype_water   = 9   !< soiltype for water
+
+ 
+
+  CALL define_soiltype(isoil_data, &
+
+       undef_soiltype,         &
+
+       default_soiltype,       &
+
+       soiltype_ice,           &
+
+       soiltype_water,         &
+
+       soil_data)
+
+ 
+
+  CALL logging%info('Coastline Antarctica')
+
+ 
+
+  IF (i_landuse_data == i_lu_globcover .OR. i_landuse_data == i_lu_ecci) THEN
+
+ 
+
+    SELECT CASE (i_landuse_data)
+
+    CASE (i_lu_globcover)
+
+      ilu_bare_soil = i_gcv_bare_soil
+
+      ilu_snow_ice  = i_gcv__snow_ice
+
+    CASE (i_lu_ecci)
+
+      ilu_bare_soil = i_ecci_bare_soil
+
+      ilu_snow_ice  = i_ecci__snow_ice
+
+    END SELECT
+
+ 
+
+ 
+
+  DO k=1,tg%ke
+
+      DO j=1,tg%je
+
+        DO i=1,tg%ie
+
+         IF (lat_geo(i,j,k) < -60._wp     .AND. &
+
+             fr_land_lu(i,j,k)  < 0.95_wp .AND. &
+
+             hh_topo(i,j,k) < 100._wp  ) THEN
+
+         lu_class_fraction(i,j,k,ilu_bare_soil) = lu_class_fraction(i,j,k,ilu_bare_soil) + &
+
+            lu_class_fraction(i,j,k,ilu_snow_ice) ! add always wrong ice frac to bare soil
+
+         lu_class_fraction(i,j,k,ilu_snow_ice) = 0._wp
+
+         soiltype_fao(i,j,k) = 2
+
+        END IF
+
+        END DO
+
+     END DO
+
+  END DO
+
+END IF
