@@ -17,8 +17,11 @@ The preprocessing in the ICON model (G. Zängl):
 was moved to the EXTPAR consistency check by:
 
 ``!------------------------------------------------------------------------------------------
+
   !------------- soil data consistency ------------------------------------------------------
+
   !------------------------------------------------------------------------------------------
+
   !undef_soiltype   = 0 ! \TODO read undef_soiltype from netcdf file (_Fill_Value)
   !default_soiltype = 5 ! default soil type loam
   !soiltype_ice     = 1   !< soiltype for ice
