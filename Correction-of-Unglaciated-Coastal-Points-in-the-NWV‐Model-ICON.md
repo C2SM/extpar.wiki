@@ -64,6 +64,8 @@ This logic was later moved to the EXTPAR consistency check:
 
 ## Differences in Albedo, Land Use Classes, and Soil Type
 
+![Zwischenablage_03-13-2025_01](https://github.com/user-attachments/assets/cbb104b1-1260-487e-b3bc-3de3e45220d1)
+
 The adjustment resulted in noticeable differences across several parameters:
 
    **Land Use Classes:** The land use class shifted from "snow/ice" (ilu_snow_ice) to "bare soil" (ilu_bare_soil), providing a more accurate representation of actual surface conditions.
