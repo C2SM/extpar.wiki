@@ -76,3 +76,5 @@ These changes enhance the model’s accuracy near coastal areas and improve its 
 Difference of EXTPAR NetCDF for Grid 0026_R03B07_G (corrected-original)
 
 
+
+![diff_ORIG2_25](https://github.com/user-attachments/assets/b140cc98-d363-450a-b810-3f6d977ee01d)
