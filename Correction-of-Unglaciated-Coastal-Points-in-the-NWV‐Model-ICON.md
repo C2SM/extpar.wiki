@@ -5,7 +5,7 @@ In the physiographic data of the ICON model for Antarctica, an update was implem
 Prior to this update, certain coastal areas in the model were inaccurately classified as glaciated, despite local observational data indicating the absence of ice in these regions. This misalignment originated from the datasets initially used in the model’s physiographic data processor, EXTPAR. By post-processing the data to more accurately reflect the true extent of unglaciated zones—such as rocky outcrops and ice-free coastal plains—the updated model achieved greater consistency with ground-based observations.
 ## Technical Implementation
 
-The preprocessing in the ICON model (developed by G. Zängl) was originally implemented as follows:
+The preprocessing routine (developed by G. Zängl) in the ICON model  was originally implemented as follows:
 
 `! Test: Reset partial land points along the Antarctic coast from glacier to bare soil`
 
