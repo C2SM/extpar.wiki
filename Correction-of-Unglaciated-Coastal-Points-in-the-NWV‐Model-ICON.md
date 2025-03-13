@@ -1,4 +1,4 @@
-In the physiographic data of the ICON model for Antarctica, a significant update was implemented to enhance the representation of coastal regions. Specifically, the correction targeted the classification of unglaciated coastal points along the Antarctic continent.
+In the physiographic data of the ICON model for Antarctica, an update was implemented to enhance the representation of coastal regions. Specifically, the correction targeted the classification of unglaciated coastal points along the Antarctic continent.
 
 ## Background of the Adjustment
 
