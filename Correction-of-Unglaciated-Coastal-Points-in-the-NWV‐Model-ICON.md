@@ -41,7 +41,7 @@ This logic was later moved to the EXTPAR consistency check:
 
      `IF (lat_geo(i,j,k) < -60._wp     .AND. &`
 
-         `fr_land_lu(i,j,k)  < 0.5_wp .AND. & ! Change from 0.95 to 0.5`
+         `fr_land_lu(i,j,k)  < 0.5_wp .AND. & ! **Change from 0.95 to 0.5**`
 
          `hh_topo(i,j,k) < 100._wp  ) THEN`
 
